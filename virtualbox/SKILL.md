@@ -1,13 +1,13 @@
 ---
 name: virtualbox
-description: "Control and manage VirtualBox virtual machines directly from Clawdbot. Start, stop, snapshot, clone, configure and monitor VMs using VBoxManage CLI. Supports full lifecycle management including VM creation, network configuration, shared folders, and performance monitoring."
+description: "Control and manage VirtualBox virtual machines directly from openclaw. Start, stop, snapshot, clone, configure and monitor VMs using VBoxManage CLI. Supports full lifecycle management including VM creation, network configuration, shared folders, and performance monitoring."
 homepage: https://www.virtualbox.org/manual/ch08.html
-metadata: {"clawdbot":{"emoji":"🖥️","requires":{"bins":["VBoxManage"]}}}
+metadata: {"openclaw":{"emoji":"🖥️","requires":{"bins":["VBoxManage"]}}}
 ---
 
 # VirtualBox Skill
 
-Control and manage VirtualBox virtual machines directly from Clawdbot using the VBoxManage command-line interface. This skill provides comprehensive VM lifecycle management, configuration, and monitoring capabilities.
+Control and manage VirtualBox virtual machines directly from openclaw using the VBoxManage command-line interface. This skill provides comprehensive VM lifecycle management, configuration, and monitoring capabilities.
 
 ## Setup
 
