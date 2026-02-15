@@ -6,7 +6,7 @@ A collection of skills and tools for AI assistants.
 
 ### VirtualBox Skill
 
-Control and manage VirtualBox virtual machines directly from Clawdbot using the VBoxManage CLI.
+Control and manage VirtualBox virtual machines directly from Openclaw using the VBoxManage CLI.
 
 **Features:**
 - 🖥️ VM lifecycle management (start, stop, pause, reset)
